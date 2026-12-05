@@ -2899,6 +2899,12 @@
       "network_border_group": "us-west-1"
     },
     {
+      "ip_prefix": "3.45.144.0/20",
+      "region": "sa-west-1",
+      "service": "AMAZON",
+      "network_border_group": "sa-west-1"
+    },
+    {
       "ip_prefix": "15.221.36.0/22",
       "region": "ap-southeast-1",
       "service": "AMAZON",
@@ -11771,6 +11777,12 @@
       "region": "ap-southeast-1",
       "service": "AMAZON",
       "network_border_group": "ap-southeast-1"
+    },
+    {
+      "ip_prefix": "51.0.248.0/24",
+      "region": "eusc-de-east-1",
+      "service": "AMAZON",
+      "network_border_group": "eusc-de-east-1"
     },
     {
       "ip_prefix": "52.93.90.165/32",
@@ -21661,6 +21673,12 @@
       "network_border_group": "us-east-1"
     },
     {
+      "ip_prefix": "15.248.192.0/31",
+      "region": "us-south-1",
+      "service": "AMAZON",
+      "network_border_group": "us-south-1"
+    },
+    {
       "ip_prefix": "16.56.0.0/18",
       "region": "us-east-1",
       "service": "AMAZON",
@@ -31337,6 +31355,12 @@
       "region": "ap-southeast-1",
       "service": "AMAZON",
       "network_border_group": "ap-southeast-1"
+    },
+    {
+      "ip_prefix": "64.113.200.0/21",
+      "region": "us-west-2",
+      "service": "AMAZON",
+      "network_border_group": "us-west-2"
     },
     {
       "ip_prefix": "99.83.110.0/24",
@@ -42085,6 +42109,12 @@
       "network_border_group": "us-west-1"
     },
     {
+      "ip_prefix": "3.45.144.0/20",
+      "region": "sa-west-1",
+      "service": "EC2",
+      "network_border_group": "sa-west-1"
+    },
+    {
       "ip_prefix": "46.51.192.0/20",
       "region": "eu-west-1",
       "service": "EC2",
@@ -45287,6 +45317,12 @@
       "region": "ap-southeast-1",
       "service": "EC2",
       "network_border_group": "ap-southeast-1"
+    },
+    {
+      "ip_prefix": "51.0.248.0/24",
+      "region": "eusc-de-east-1",
+      "service": "EC2",
+      "network_border_group": "eusc-de-east-1"
     },
     {
       "ip_prefix": "52.200.0.0/13",
@@ -52019,6 +52055,12 @@
       "region": "ap-southeast-1",
       "service": "EC2",
       "network_border_group": "ap-southeast-1"
+    },
+    {
+      "ip_prefix": "64.113.200.0/21",
+      "region": "us-west-2",
+      "service": "EC2",
+      "network_border_group": "us-west-2"
     },
     {
       "ip_prefix": "3.128.0.0/15",
@@ -61850,6 +61892,12 @@
     },
     {
       "ip_prefix": "51.72.26.128/25",
+      "region": "eusc-de-east-1",
+      "service": "EFS",
+      "network_border_group": "eusc-de-east-1"
+    },
+    {
+      "ip_prefix": "51.72.40.0/25",
       "region": "eusc-de-east-1",
       "service": "EFS",
       "network_border_group": "eusc-de-east-1"
@@ -78348,7 +78396,7 @@
       "ipv6_prefix": "2600:f0fb:c807::/48",
       "region": "us-east-1",
       "service": "AMAZON",
-      "network_border_group": "us-east-1"
+      "network_border_group": "us-east-1-mia-2"
     },
     {
       "ipv6_prefix": "2606:f40:2100::/40",
@@ -78564,7 +78612,7 @@
       "ipv6_prefix": "2600:f0fb:c808::/48",
       "region": "us-east-1",
       "service": "AMAZON",
-      "network_border_group": "us-east-1"
+      "network_border_group": "us-east-1-chi-2"
     },
     {
       "ipv6_prefix": "2606:7b40:10ff:a200::/60",
@@ -79891,6 +79939,12 @@
       "region": "us-west-2",
       "service": "AMAZON",
       "network_border_group": "us-west-2"
+    },
+    {
+      "ipv6_prefix": "2600:f0fb:c809::/48",
+      "region": "us-east-1",
+      "service": "AMAZON",
+      "network_border_group": "us-east-1-nyc-2"
     },
     {
       "ipv6_prefix": "2606:7b40:1b0d:8200::/56",
@@ -100902,7 +100956,7 @@
       "ipv6_prefix": "2600:f0fb:c807::/48",
       "region": "us-east-1",
       "service": "EC2",
-      "network_border_group": "us-east-1"
+      "network_border_group": "us-east-1-mia-2"
     },
     {
       "ipv6_prefix": "2606:f40:2100::/40",
@@ -101070,7 +101124,7 @@
       "ipv6_prefix": "2600:f0fb:c808::/48",
       "region": "us-east-1",
       "service": "EC2",
-      "network_border_group": "us-east-1"
+      "network_border_group": "us-east-1-chi-2"
     },
     {
       "ipv6_prefix": "2606:7b40:10ff:a200::/60",
@@ -102163,6 +102217,12 @@
       "region": "us-west-2",
       "service": "EC2",
       "network_border_group": "us-west-2"
+    },
+    {
+      "ipv6_prefix": "2600:f0fb:c809::/48",
+      "region": "us-east-1",
+      "service": "EC2",
+      "network_border_group": "us-east-1-nyc-2"
     },
     {
       "ipv6_prefix": "2606:7b40:1b0d:8200::/56",
