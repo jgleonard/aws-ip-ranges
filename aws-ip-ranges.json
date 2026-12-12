@@ -34393,6 +34393,12 @@
       "network_border_group": "ap-southeast-4"
     },
     {
+      "ip_prefix": "16.27.202.0/23",
+      "region": "ap-southeast-4",
+      "service": "AMAZON",
+      "network_border_group": "ap-southeast-4"
+    },
+    {
       "ip_prefix": "16.50.144.0/25",
       "region": "ap-southeast-4",
       "service": "AMAZON",
@@ -42833,6 +42839,12 @@
       "region": "ap-southeast-1",
       "service": "EC2",
       "network_border_group": "ap-southeast-1"
+    },
+    {
+      "ip_prefix": "56.244.0.0/16",
+      "region": "ap-south-1",
+      "service": "EC2",
+      "network_border_group": "ap-south-1"
     },
     {
       "ip_prefix": "204.236.128.0/18",
